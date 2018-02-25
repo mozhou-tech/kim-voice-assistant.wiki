@@ -1,2 +1,3 @@
-[Home](Home.md)
-[安装](安装.md)
+[Home](https://github.com/tenstone/kim-voice-assistant/wiki/Home)
+
+[安装](https://github.com/tenstone/kim-voice-assistant/wiki/安装)
