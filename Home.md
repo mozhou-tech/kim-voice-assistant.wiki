@@ -1,9 +1,22 @@
-## 物联网终端（IoT Client）
+## 目录
 
-作为物联网设备的主控端，可以运行在树莓派、个人电脑等类型设备上。
+### 安装
 
-## 远程会话组件（Remote Talk Server）
+1. [安装物联网终端（IoT Client）](https://github.com/tenstone/kim-voice-assistant/wiki/安装(IotClient))
+2. [安装远程会话组件（Remote Talk Server）](https://github.com/tenstone/kim-voice-assistant/wiki/安装(RemoteTalk))
 
-远程会话组件为物联网设备提供远程交互的功能。
+### 配置
 
- 
+1. [获取阿里云AccessKey](https://github.com/tenstone/kim-voice-assistant/wiki/获取阿里云AccessKey)
+
+### 使用
+
+
+
+### 原理介绍
+
+1. [Kim大脑]( https://github.com/tenstone/kim-voice-assistant/wiki/Kim大脑)
+
+### 开发
+
+1. [开发自定义插件]( https://github.com/tenstone/kim-voice-assistant/wiki/自定义插件)
