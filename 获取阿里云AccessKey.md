@@ -11,12 +11,23 @@
 | AliyunOTSFullAccess      | 管理表格存储服务(OTS)的权限     |
 | AliyunDyvmsFullAccess    | 管理语音服务(VMS)的权限         |
 
-### 适用范围
-
-根据上节设置权限后，远程会话服务中可以使用同一个AccessKey。
-
 ### 操作步骤
 
 1. 访问子账号创建向导：https://ram.console.aliyun.com/#/user/list?guide
 2. 输入子账号用户名（取名随意）
-3. ​
+3. 根据第一节“账号权限”设置子账号权限
+4. 下载并保存AccessKey备用
+
+### 使用场景
+
+Kim的Iot Client和Remote Talk Server安装配置时，都会用到AccessKeyId和AccessKeySecret，复制setting-example.yaml为setting.yaml，按注释说明在对应的位置填写AccessKeyID和AccessKeySecret。
+
+```bash
+aliyun:
+  # 阿里云账号AK，（建议使用子账号，并赋予函数计算、IOT权限、表格存储权限）
+  ak_id: ""   # <填写你的阿里云AccessKeyID>
+  ak_secret: "" # <填写你的阿里云AccessKeySecret>
+```
+
+
+
