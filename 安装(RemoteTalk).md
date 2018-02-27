@@ -1,13 +1,11 @@
-## 安装
+## 通过Docker镜像
 
-### 通过Docker镜像
+通过Dockerfile构建安装镜像，需要在服务器中预先安装docker服务。Docker的安装方法请参见[官方文档](https://docs.docker.com/install/)，本文就不多赘述。以下为安装步骤：
 
-通过Dockerfile构建镜像需要在服务器中预先安装docker，Docker的安装方法请参见[官方文档](https://docs.docker.com/install/)。以下为安装步骤：
-
-Step1：下载代码到本地（服务器） <br>
-Step2：将setting-example.yaml复制为setting.yaml，并将对应的阿里云配置改成你自己的 <br>
-Step3：运行 "docker build -t kim-server . " 命令构建镜像 <br>
-Step4：运行 "docker run -itd -p 5004:80 kim-server" 启动服务（如果你使用阿里云ECS，请开放5004端口安全策略） <br>
+1. 下载代码到本地（服务器）
+2. 将setting-example.yaml复制为setting.yaml，并将对应的阿里云配置改成你自己的 
+3. 运行 "docker build -t kim-server . " 命令构建镜像 
+4. 运行 "docker run -itd -p 5004:80 kim-server" 启动服务（如果使用阿里云ECS，需开放5004端口安全策略）
 
 TIPS：
 
@@ -26,7 +24,9 @@ docker ls -a # 查看所有容器
 
 https://cr.console.aliyun.com/#/accelerator
 
-### 直接安装
+
+
+## 直接安装
 
 #### 基于macOS安装
 

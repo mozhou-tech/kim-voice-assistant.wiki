@@ -1,4 +1,8 @@
-## RAM子账号
+## 背景
+
+Kim大量使用了阿里云的服务，基于阿里云API访问机制和安全性，我们会使用阿里云子账号的AccessKey来实现智能设备对云端能力的访问。
+
+## 开通子账号
 
 ### 账号权限
 
@@ -28,6 +32,4 @@ aliyun:
   ak_id: ""   # <填写你的阿里云AccessKeyID>
   ak_secret: "" # <填写你的阿里云AccessKeySecret>
 ```
-
-
 
