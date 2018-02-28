@@ -2,7 +2,7 @@
 
 建议使用阿里云ECS，配置1核CPU + 1G内存足够，下图为配置示例：
 
-![Snip20180228_38](/Volumes/MacintoshHD/WorkHub/PycharmProjects/kim-voice-assistant.wiki/images/Snip20180228_38.png)
+![Snip20180228_38](images/Snip20180228_38.png)
 
 [阿里云ECS优惠券领取入口]((https://promotion.aliyun.com/ntms/act/ambassador/sharetouser.html?userCode=tez2yu1g&productCode=vm&utm_source=tez2yu1g))
 
