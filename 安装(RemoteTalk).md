@@ -4,7 +4,7 @@
 
 ![Snip20180228_38](images/Snip20180228_38.png)
 
-[阿里云ECS优惠券领取入口](https://promotion.aliyun.com/ntms/act/ambassador/sharetouser.html?userCode=tez2yu1g&productCode=vm&utm_source=tez2yu1g)
+[阿里云ECS领券入口](https://promotion.aliyun.com/ntms/act/ambassador/sharetouser.html?userCode=tez2yu1g&productCode=vm&utm_source=tez2yu1g)
 
 ## 通过Docker镜像
 
