@@ -1,8 +1,8 @@
 
-### Wiki指南
+## Wiki指南
 本文档的宗旨，是帮助Kim的使用者快速上手项目，建议优先阅读。
 
-### 项目指南
+## 项目指南
 
 设备端地址：https://github.com/tenstone/kim-voice-assistant
 > 设备端（IoT Client）可独立运行
@@ -23,7 +23,7 @@
 | Chatbot    | 对话聊天   | 无                       | 当没有插件匹配到时唤醒      |
 | ClearCache | 清空缓存   |  ["清空缓存", '清缓存']  |  清除tts缓存           |
 
-### 视频指南
+##^…… 视频指南
 
 1. Kim设备端演示
 1. Kim远程会话演示

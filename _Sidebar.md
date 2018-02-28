@@ -1,5 +1,5 @@
 **介绍**
-* [Home](https://github.com/tenstone/kim-voice-assistant/wiki/Home)
+* [首页](https://github.com/tenstone/kim-voice-assistant/wiki/Home)
 
 **安装与配置**
 * [安装设备端](https://github.com/tenstone/kim-voice-assistant/wiki/安装(IotClient))
