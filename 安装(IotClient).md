@@ -6,7 +6,43 @@
 
 ## 安装
 
+建议使用virtualenv安装Kim设备端，这样会产生一个独立的项目运行环境而不会对机器内安装的其它Python软件造成影响。
 
+1. 安装前，请检查环境，Kim需要Python3.6
+
+   ```shell
+   $python --version  # 返回Python 3.6.x，其它版本需要另行编译安装
+   ```
+
+2. 安装virtualenv
+
+   ```shell
+   $pip install virtualenv
+   ```
+
+3. 进入安装目录，使用git下载代码
+
+   ```shell
+   $mkdir ~/app
+   $cd ~/app
+   $git clone https://github.com/tenstone/kim-voice-assistant.git
+   ```
+
+4. 待克隆完成后，进入目录，激活virtualenv
+
+   ```shell
+   $cd kim-voice-assistant
+   $virtualenv --no-site-packages venv
+   $source venv/bin/activate
+   ```
+
+5. 安装依赖
+
+   ```shell
+   $pip install -r requirements.txt
+   ```
+
+   ​
 
 ## 运行
 
