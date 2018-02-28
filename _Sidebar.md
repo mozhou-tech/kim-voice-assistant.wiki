@@ -1,15 +1,18 @@
-### 介绍
-
+**介绍**
 * [Home](https://github.com/tenstone/kim-voice-assistant/wiki/Home)
-
 * [硬件支持](https://github.com/tenstone/kim-voice-assistant/wiki/硬件支持)
+* [Kim内置插件](https://github.com/tenstone/kim-voice-assistant/wiki/内置插件)
 
-### 安装
-
+**安装与配置**
 * [安装设备端](https://github.com/tenstone/kim-voice-assistant/wiki/安装(IotClient))
 * [安装远程会话端](https://github.com/tenstone/kim-voice-assistant/wiki/安装(RemoteTalk))
+* [获取阿里云AccessKey](https://github.com/tenstone/kim-voice-assistant/wiki/获取阿里云AccessKey)
+* [配置物联网套件](https://github.com/tenstone/kim-voice-assistant/wiki/配置物联网套件)
+* [配置表格存储](https://github.com/tenstone/kim-voice-assistant/wiki/配置表格存储)
+* [配置云小蜜聊天机器人](https://github.com/tenstone/kim-voice-assistant/wiki/配置云小蜜聊天机器人)
+* [配置DingTalk群机器人](https://github.com/tenstone/kim-voice-assistant/wiki/配置DingTalk群机器人)
 
-
-### 开发
-
-* [开发自定义插件](https://github.com/tenstone/kim-voice-assistant/wiki/自定义插件)
+**插件开发**
+* [开发自定义插件](https://github.com/tenstone/kim-voice-assistant/wiki/开发自定义插件)
+* [接入阿里云API市场](https://github.com/tenstone/kim-voice-assistant/wiki/接入阿里云API市场)
+* [接入HomeAssistant](https://github.com/tenstone/kim-voice-assistant/wiki/HA接入HomeAssistant)
