@@ -1,1 +1,5 @@
-文档完善中
+## 硬件支持
+
+支持树莓派、Macbook、PC等硬件平台，支持Linux、macOS、Windows操作系统。
+
+目前仅支持

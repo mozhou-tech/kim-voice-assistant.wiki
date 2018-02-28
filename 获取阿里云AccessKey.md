@@ -24,7 +24,9 @@ Kim大量使用了阿里云的服务，基于阿里云API访问机制和安全�
 
 ### 使用场景
 
-Kim的Iot Client和Remote Talk Server安装配置时，都会用到AccessKeyId和AccessKeySecret，复制setting-example.yaml为setting.yaml，按注释说明在对应的位置填写AccessKeyID和AccessKeySecret。
+Kim的Iot Client和Remote Talk Server安装配置时，都会用到AccessKeyId和AccessKeySecret。
+
+在安装时，复制setting-example.yaml为setting.yaml，然后按注释说明在对应的位置填写AccessKeyID和AccessKeySecret。
 
 ```bash
 aliyun:
@@ -33,3 +35,4 @@ aliyun:
   ak_secret: "" # <填写你的阿里云AccessKeySecret>
 ```
 
+配置成功之后，Kim就具备访问阿里云上的资源和服务的权限。

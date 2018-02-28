@@ -2,11 +2,11 @@
 
 ### 术语
 
-| 名称                            | 说明                                                      |
-| ------------------------------- | --------------------------------------------------------- |
-| 物联网客户端(IoT Client)        | 安装在设备上的客户端程序，是Kim的主控端，处理一切交互操作 |
-| 远程会话组件(RemoteTalk Server) | 可安装在云端或设备上，通过MQTT协议与设备通信              |
-| 语义仲裁算法(KSM)               | 基于分词技术的中文语义比对算法                            |
+| 名称         | 说明                                                      |                   |
+| ------------ | --------------------------------------------------------- | ----------------- |
+| 物联网客户端 | 安装在设备上的客户端程序，是Kim的主控端，处理一切交互操作 | IoT Client        |
+| 远程会话组件 | 可安装在云端或设备上，通过MQTT协议与设备通信              | RemoteTalk Server |
+| 语义仲裁算法 | 基于分词技术的中文语义比对算法                            | KSM               |
 
 ### 安装
 
@@ -16,14 +16,10 @@
 ### 配置
 
 1. [获取阿里云AccessKey](https://github.com/tenstone/kim-voice-assistant/wiki/获取阿里云AccessKey)
-
-### 使用
-
-
-
-### 原理介绍
-
-1. [Kim大脑]( https://github.com/tenstone/kim-voice-assistant/wiki/Kim大脑)
+2. [配置阿里云物联网套件](https://github.com/tenstone/kim-voice-assistant/wiki/阿里云物联网套件)
+3. [配置云小蜜聊天机器人](https://github.com/tenstone/kim-voice-assistant/wiki/配置云小蜜聊天机器人)
+4. [配置表格存储](https://github.com/tenstone/kim-voice-assistant/wiki/配置表格存储)
+5. [配置DingTalk机器人](https://github.com/tenstone/kim-voice-assistant/wiki/配置DingTalk机器人)
 
 ### 开发
 
