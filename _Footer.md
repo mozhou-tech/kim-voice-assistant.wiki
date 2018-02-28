@@ -1,1 +1,1 @@
-Kim，你的私人助理。   [[领取阿里云ECS优惠券]((https://promotion.aliyun.com/ntms/act/ambassador/sharetouser.html?userCode=tez2yu1g&productCode=vm&utm_source=tez2yu1g))]
+Kim，你的私人助理。 

@@ -1,3 +1,11 @@
+## 硬件支持
+
+建议使用阿里云ECS，配置1核CPU + 1G内存足够，下图为配置示例：
+
+![Snip20180228_38](/Volumes/MacintoshHD/WorkHub/PycharmProjects/kim-voice-assistant.wiki/images/Snip20180228_38.png)
+
+[阿里云ECS优惠券领取入口]((https://promotion.aliyun.com/ntms/act/ambassador/sharetouser.html?userCode=tez2yu1g&productCode=vm&utm_source=tez2yu1g))
+
 ## 通过Docker镜像
 
 通过Dockerfile构建安装镜像，需要在服务器中预先安装docker服务。Docker的安装方法请参见[官方文档](https://docs.docker.com/install/)，本文就不多赘述。以下为安装步骤：
@@ -23,8 +31,6 @@ docker ls -a # 查看所有容器
 #### 配置镜像加速器
 
 https://cr.console.aliyun.com/#/accelerator
-
-
 
 ## 直接安装
 
