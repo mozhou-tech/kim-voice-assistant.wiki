@@ -42,10 +42,10 @@
    $pip install -r requirements.txt
    ```
 
-6. 更新三方贡献插件集
+6. 更新自定义插件集（社区贡献）
 
    ```shell
-   $git submodule update contrib
+   $git submodule update --remote
    ```
 
    ​
