@@ -42,6 +42,12 @@
    $pip install -r requirements.txt
    ```
 
+6. 更新三方贡献插件集
+
+   ```shell
+   $git submodule update contrib
+   ```
+
    ​
 
 ## 运行
