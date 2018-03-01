@@ -14,7 +14,7 @@
 * [配置HA与小米智能](https://github.com/tenstone/kim-voice-assistant/wiki/配置HA与小米智能)
 
 **插件开发**
-* [开发自定义插件](https://github.com/tenstone/kim-voice-assistant/wiki/开发自定义插件)
+* [自定义插件](https://github.com/tenstone/kim-voice-assistant/wiki/开发自定义)
 * [接入阿里云API市场](https://github.com/tenstone/kim-voice-assistant/wiki/阿里云API市场)
 * [接入HomeAssistant](https://github.com/tenstone/kim-voice-assistant/wiki/HA接入HomeAssistant)
 * [插件贡献方法](https://github.com/tenstone/kim-voice-assistant/wiki/插件贡献方法)
