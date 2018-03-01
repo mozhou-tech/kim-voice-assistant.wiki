@@ -48,16 +48,15 @@
    $git submodule update --remote
    ```
 
-   ​
 
 ## 运行
 
-* 进行项目根目录，执行
+* 进行项目根目录，执行下列命令
 
   ```shell
-  python run.py 
-  python run.py --textmode
-  python run.py --info --output
+  $python run.py 
+  $python run.py --textmode
+  $python run.py --info --output
   ```
 
 * 参数说明
