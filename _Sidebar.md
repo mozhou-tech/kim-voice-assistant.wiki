@@ -1,5 +1,6 @@
 **介绍**
 * [首页](https://github.com/tenstone/kim-voice-assistant/wiki/Home)
+* [畅想智能家居](https://github.com/tenstone/kim-voice-assistant/wiki/畅想智能家居)
 
 **安装与配置**
 * [安装设备端](https://github.com/tenstone/kim-voice-assistant/wiki/安装(IotClient))
