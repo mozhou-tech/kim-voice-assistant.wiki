@@ -27,7 +27,6 @@ AppCode阿里云API市场的简单授权方法，参考["使用 AppCode 调用"]
    PRIORITY = 11
    logger = logging.getLogger()
 
-
    def handle(text, mic, profile, iot_client=None,chatbot=None):
        text = ''.join(text)
        text = text.replace('翻译一下', '', 1)
@@ -52,12 +51,18 @@ AppCode阿里云API市场的简单授权方法，参考["使用 AppCode 调用"]
        else:
            mic.say('阿里云接口调用出错，检查一下插件吧')
 
-
    def is_valid(text):
        return is_all_word_segment_in_text(WORDS, text)
 
    ```
-
+   
 2. **天气预报**
 
+   ```python
+   
 
+   ```
+
+
+
+   
