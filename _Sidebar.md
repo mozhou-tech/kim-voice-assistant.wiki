@@ -3,6 +3,7 @@
 * [畅想智能家居](https://github.com/tenstone/kim-voice-assistant/wiki/畅想智能家居)
 
 **安装与配置**
+* [树莓派硬件指南](https://github.com/tenstone/kim-voice-assistant/wiki/树莓派硬件指南)
 * [安装设备端](https://github.com/tenstone/kim-voice-assistant/wiki/安装(IotClient))
 * [安装远程会话端](https://github.com/tenstone/kim-voice-assistant/wiki/安装(RemoteTalk))
 * [获取阿里云AccessKey](https://github.com/tenstone/kim-voice-assistant/wiki/获取阿里云AccessKey)

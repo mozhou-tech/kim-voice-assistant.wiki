@@ -1,6 +1,6 @@
 ## 背景
 
-Kim大量使用了阿里云的服务，基于阿里云API访问机制和安全性，我们会使用阿里云子账号的AccessKey来实现智能设备对云端能力的访问。
+Kim大量使用了阿里云的服务，基于阿里云API访问机制和安全性，我们会使用阿里云子账号的`AccessKey`来实现智能设备对云端能力的访问。
 
 ## 开通子账号
 
@@ -20,13 +20,13 @@ Kim大量使用了阿里云的服务，基于阿里云API访问机制和安全�
 1. 访问子账号创建向导：https://ram.console.aliyun.com/#/user/list?guide
 2. 输入子账号用户名（取名随意）
 3. 根据第一节“账号权限”设置子账号权限
-4. 下载并保存AccessKey备用
+4. 下载并保存`AccessKey`备用
 
 ### 使用场景
 
-Kim的Iot Client和Remote Talk Server安装配置时，都会用到AccessKeyId和AccessKeySecret。
+Kim的`Iot Client`和`Remote Talk Server`安装配置时，都会用到`AccessKeyId`和`AccessKeySecret`。
 
-在安装时，复制setting-example.yaml为setting.yaml，然后按注释说明在对应的位置填写AccessKeyID和AccessKeySecret。
+在安装时，复制`setting-example.yaml`为`setting.yaml`，然后按注释说明在对应的位置填写`AccessKeyID`和AccessKeySecret。
 
 ```bash
 aliyun:
