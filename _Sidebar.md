@@ -23,3 +23,4 @@
 
 * [HA的配置与安装](https://github.com/tenstone/kim-voice-assistant/wiki/HA的配置与安装)
 * [小米智能家居](https://github.com/tenstone/kim-voice-assistant/wiki/小米智能家居)
+
