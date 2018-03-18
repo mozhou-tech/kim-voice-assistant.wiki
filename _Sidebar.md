@@ -13,9 +13,8 @@
 * [配置DingTalk群机器人](https://github.com/tenstone/kim-voice-assistant/wiki/配置DingTalk群机器人)
 
 **插件开发**
-* [自定义插件](https://github.com/tenstone/kim-voice-assistant/wiki/开发自定义)
+* [自定义插件](https://github.com/tenstone/kim-voice-assistant/wiki/自定义插件)
 * [接入阿里云API市场](https://github.com/tenstone/kim-voice-assistant/wiki/阿里云API市场)
-* [接入HomeAssistant](https://github.com/tenstone/kim-voice-assistant/wiki/接入HomeAssistant)
 * [插件贡献方法](https://github.com/tenstone/kim-voice-assistant/wiki/插件贡献方法)
 
 
